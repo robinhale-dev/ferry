@@ -4,7 +4,7 @@ export const boats = [
   { hour: 12, note: 'With soup' },
   { hour: 15, note: 'With the sheep' },
   { hour: 18, note: 'With the sunset' },
-  { hour: 23, note: 'The last boat' },
+  { hour: 25, note: 'The last boat' },
 ];
 
 export function last() {
